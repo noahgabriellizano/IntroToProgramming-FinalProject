@@ -37,9 +37,9 @@ public class Address {
     }
 
     /**
-     * checks if poistal codes valid
+     * checks if postal codes valid
      * @param postalCode inputted postal code
-     * @return true if valid false if not
+     * @return true if valid and false if it is not
      */
     public static boolean isPostalCodeValid(String postalCode) {
         if(postalCode.length() != 6) {
