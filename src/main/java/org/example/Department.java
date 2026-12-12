@@ -24,9 +24,9 @@ public class Department {
     }
 
     /**
-     * checks if deprtment name is valid
+     * checks if department name is valid
      * @param departmentName the inputted name
-     * @return true if valid false if not
+     * @return true if valid or false if not
      */
     public static boolean isDepartmentNameValid(String departmentName) {
         for (int i = 0; i < departmentName.length(); i++) {
