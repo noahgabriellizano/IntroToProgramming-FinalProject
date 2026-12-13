@@ -33,7 +33,7 @@ public class Course {
     /**
      * adds a student to registered students then adds a null score to final scores and for each assignment
      * @param student the inputted student
-     * @return true if registered students doesnt contain student false otherwise
+     * @return true if registered students doesn't contain student false otherwise
      */
     public boolean registerStudent(Student student) {
         if (registeredStudents.contains(student)) {
@@ -55,7 +55,7 @@ public class Course {
 
     /**
      * calculates the weighted average score for a student
-     * @return the weightred average score
+     * @return the weighted average score
      */
     public int[] calcStudentsAverage() {
         int[] weightedScores = new int[registeredStudents.size()];
@@ -72,7 +72,7 @@ public class Course {
     /**
      * adds an assignment to the assignments array list
      * @param assignmentName inputted assignment name
-     * @param weight inputted wiehgt
+     * @param weight inputted weight
      * @return true
      */
     public boolean addAssignment(String assignmentName, double weight) {
