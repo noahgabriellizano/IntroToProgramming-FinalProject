@@ -5,7 +5,7 @@
 - Name: Noah Gabriel Lizano
 - Student Number: 2683548
 
-@https://github.com/noahgabriellizano/IntroToProgramming
+@https://github.com/noahgabriellizano/IntroToProgramming-FinalProject
 
 ## Project Description
 
