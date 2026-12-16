@@ -35,7 +35,7 @@ public class Student {
     /**
      * adds a course to the registered courses and the student to the courses list and puts null for all the course assignments
      * @param course inputted course
-     * @return true if the student doesnt already have the course or else fa;se
+     * @return true if the student doesn't already have the course or else it is false
      */
     public boolean registerCourse(Course course) {
         if (registeredCourses.contains(course)) {
@@ -56,9 +56,9 @@ public class Student {
     }
 
     /**
-     * removes the course from the registered coursesd and the student from the ccourse list
+     * removes the course from the registered courses and the student from the course list
      * @param course inputted course
-     * @return true if the student already have the course or else fa;se
+     * @return true if the student already have the course or else false
      */
     public boolean dropCourse(Course course) {
         if (!registeredCourses.contains(course)) {
